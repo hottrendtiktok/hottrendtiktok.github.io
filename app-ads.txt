@@ -29670,3 +29670,4 @@ artech-agency.tech, 80, RESELLER
 incrementx.com, 60831, DIRECT, 8728b7e97e589da4
 pubmatic.com, 158810, RESELLER, 5d62403b186f2ace
 rubiconproject.com, 19814, RESELLER, 0bfd66d529a55807"
+liftoff.ai, 617ba86500c0540018bc1728, DIRECT, c107d686becd2d77
